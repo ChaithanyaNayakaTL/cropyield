@@ -249,4 +249,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 *Empowering farmers through accessible technology and intelligent agricultural insights. Building a sustainable future for farming communities.*
 #   c r o p y i e l d  
+ #   c r o p y i e l d  
  
